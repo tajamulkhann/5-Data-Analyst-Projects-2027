@@ -4,7 +4,7 @@ I built these five projects to help you practise answering a question that comes
 
 Each project includes a practice dataset, Python code, SQL queries, a Jupyter notebook with results and an offline dashboard. All five use simulated data.
 
-**[Download all five projects](https://github.com/tajamulkhann/5-Data-Analyst-Projects-2027/archive/refs/heads/main.zip)** · [Watch the Data Analyst Roadmap](https://youtu.be/_zZk6HsCbcs)
+**[⬇️ Download all five projects](https://github.com/tajamulkhann/5-Data-Analyst-Projects-2027/archive/refs/heads/main.zip)** · [Watch the Data Analyst Roadmap](https://youtu.be/_zZk6HsCbcs)
 
 ## Choose a project
 
