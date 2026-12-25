@@ -101,7 +101,7 @@ python -m venv .venv
 source .venv/bin/activate
 # Windows PowerShell: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-cd data-analytics/09-ab-test-checkout
+cd 05-AB-Testing-and-Conversion-Analysis
 python -m jupyterlab analysis.ipynb
 ```
 
@@ -115,12 +115,6 @@ To rebuild the original dataset:
 
 ```bash
 python generate_data.py
-```
-
-From the repository root, execute all notebooks and save their real outputs:
-
-```bash
-python scripts/execute_all.py
 ```
 
 ## Power BI / Tableau extension
