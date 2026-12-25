@@ -99,7 +99,7 @@ python -m venv .venv
 source .venv/bin/activate
 # Windows PowerShell: .venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
-cd data-analytics/06-supply-chain-delivery
+cd 04-Supply-Chain-and-Inventory-Analysis
 python -m jupyterlab analysis.ipynb
 ```
 
@@ -113,12 +113,6 @@ To rebuild the original dataset:
 
 ```bash
 python generate_data.py
-```
-
-From the repository root, execute all notebooks and save their real outputs:
-
-```bash
-python scripts/execute_all.py
 ```
 
 ## Power BI / Tableau extension
