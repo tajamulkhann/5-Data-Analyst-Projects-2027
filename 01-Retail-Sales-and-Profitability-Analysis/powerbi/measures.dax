@@ -1,0 +1,20 @@
+-- Project 01: Retail Sales & Profitability Analysis
+-- Table: analysis_ready (from outputs/analysis_ready.csv)
+
+Net Sales = SUM(analysis_ready[net_sales])
+
+Total Contribution = SUM(analysis_ready[contribution])
+
+Contribution Margin % = DIVIDE([Total Contribution], [Net Sales], 0)
+
+Total Lines = COUNTROWS(analysis_ready)
+
+Return Rate % = DIVIDE(SUM(analysis_ready[returned]), [Total Lines], 0)
+
+30% Discount Margin % =
+CALCULATE(
+    [Contribution Margin %],
+    analysis_ready[discount] = 0.30
+)
+
+Average Order Line Value = DIVIDE([Net Sales], [Total Lines], 0)

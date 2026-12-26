@@ -1,0 +1,18 @@
+-- Project 03: Customer Churn & Retention Analysis
+-- Table: analysis_ready (from outputs/analysis_ready.csv)
+
+Total Customers = DISTINCTCOUNT(analysis_ready[customer_id])
+
+Retained Month 6 = SUM(analysis_ready[active_month6])
+
+Month 6 Retention % = DIVIDE([Retained Month 6], [Total Customers], 0)
+
+Month 6 Churn % = 1 - [Month 6 Retention %]
+
+Pro Retention % =
+CALCULATE([Month 6 Retention %], analysis_ready[plan] = "Pro")
+
+Basic Retention % =
+CALCULATE([Month 6 Retention %], analysis_ready[plan] = "Basic")
+
+Pro vs Basic Gap (pp) = ([Pro Retention %] - [Basic Retention %]) * 100

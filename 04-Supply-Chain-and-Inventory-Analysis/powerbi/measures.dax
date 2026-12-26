@@ -1,0 +1,25 @@
+-- Project 04: Supply Chain & Inventory Analysis
+-- Table: analysis_ready (from outputs/analysis_ready.csv)
+
+Total Orders = COUNTROWS(analysis_ready)
+
+Overall OTIF % = DIVIDE(SUM(analysis_ready[otif]), [Total Orders], 0)
+
+Unit Fill Rate % =
+DIVIDE(
+    SUM(analysis_ready[delivered_units]),
+    SUM(analysis_ready[ordered_units]),
+    0
+)
+
+Low Coverage Alerts (<7d) =
+CALCULATE(
+    COUNTROWS(analysis_ready),
+    analysis_ready[coverage_days] < 7
+)
+
+Mean Late Days = AVERAGE(analysis_ready[late_days])
+
+P90 Late Days = PERCENTILE.INC(analysis_ready[late_days], 0.90)
+
+Median Coverage Days = MEDIAN(analysis_ready[coverage_days])

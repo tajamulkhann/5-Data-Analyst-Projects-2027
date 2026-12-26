@@ -10,11 +10,28 @@ Each project includes a practice dataset, Python code, SQL queries, a Jupyter no
 
 | Project | Business question | Files |
 | :--- | :--- | :--- |
-| [01. Retail Sales and Profitability Analysis](./01-Retail-Sales-and-Profitability-Analysis/) | Should a store keep offering 30% off? | [Data](./01-Retail-Sales-and-Profitability-Analysis/data/raw.csv) · [Notebook](./01-Retail-Sales-and-Profitability-Analysis/analysis.ipynb) · [SQL](./01-Retail-Sales-and-Profitability-Analysis/analysis.sql) |
-| [02. Customer Segmentation Analysis](./02-Customer-Segmentation-Analysis/) | Which customers should get a win-back offer? | [Data](./02-Customer-Segmentation-Analysis/data/raw.csv) · [Notebook](./02-Customer-Segmentation-Analysis/analysis.ipynb) · [SQL](./02-Customer-Segmentation-Analysis/analysis.sql) |
-| [03. Customer Churn and Retention Analysis](./03-Customer-Churn-and-Retention-Analysis/) | Which subscription plan keeps more customers after six months? | [Data](./03-Customer-Churn-and-Retention-Analysis/data/raw.csv) · [Notebook](./03-Customer-Churn-and-Retention-Analysis/analysis.ipynb) · [SQL](./03-Customer-Churn-and-Retention-Analysis/analysis.sql) |
-| [04. Supply Chain and Inventory Analysis](./04-Supply-Chain-and-Inventory-Analysis/) | How often do suppliers deliver the entire order on time? | [Data](./04-Supply-Chain-and-Inventory-Analysis/data/raw.csv) · [Notebook](./04-Supply-Chain-and-Inventory-Analysis/analysis.ipynb) · [SQL](./04-Supply-Chain-and-Inventory-Analysis/analysis.sql) |
-| [05. A/B Testing and Conversion Analysis](./05-AB-Testing-and-Conversion-Analysis/) | Does the new checkout page lead to more purchases? | [Data](./05-AB-Testing-and-Conversion-Analysis/data/raw.csv) · [Notebook](./05-AB-Testing-and-Conversion-Analysis/analysis.ipynb) · [SQL](./05-AB-Testing-and-Conversion-Analysis/analysis.sql) |
+| [01. Retail Sales and Profitability Analysis](./01-Retail-Sales-and-Profitability-Analysis/) | Should a store keep offering 30% off? | [Data](./01-Retail-Sales-and-Profitability-Analysis/data/raw.csv) · [Notebook](./01-Retail-Sales-and-Profitability-Analysis/analysis.ipynb) · [SQL](./01-Retail-Sales-and-Profitability-Analysis/analysis.sql) · [Dashboard](./01-Retail-Sales-and-Profitability-Analysis/outputs/dashboard.html) · [Power BI](./01-Retail-Sales-and-Profitability-Analysis/powerbi/POWERBI_BUILD_GUIDE.md) |
+| [02. Customer Segmentation Analysis](./02-Customer-Segmentation-Analysis/) | Which customers should get a win-back offer? | [Data](./02-Customer-Segmentation-Analysis/data/raw.csv) · [Notebook](./02-Customer-Segmentation-Analysis/analysis.ipynb) · [SQL](./02-Customer-Segmentation-Analysis/analysis.sql) · [Dashboard](./02-Customer-Segmentation-Analysis/outputs/dashboard.html) · [Power BI](./02-Customer-Segmentation-Analysis/powerbi/POWERBI_BUILD_GUIDE.md) |
+| [03. Customer Churn and Retention Analysis](./03-Customer-Churn-and-Retention-Analysis/) | Which subscription plan keeps more customers after six months? | [Data](./03-Customer-Churn-and-Retention-Analysis/data/raw.csv) · [Notebook](./03-Customer-Churn-and-Retention-Analysis/analysis.ipynb) · [SQL](./03-Customer-Churn-and-Retention-Analysis/analysis.sql) · [Dashboard](./03-Customer-Churn-and-Retention-Analysis/outputs/dashboard.html) · [Power BI](./03-Customer-Churn-and-Retention-Analysis/powerbi/POWERBI_BUILD_GUIDE.md) |
+| [04. Supply Chain and Inventory Analysis](./04-Supply-Chain-and-Inventory-Analysis/) | How often do suppliers deliver the entire order on time? | [Data](./04-Supply-Chain-and-Inventory-Analysis/data/raw.csv) · [Notebook](./04-Supply-Chain-and-Inventory-Analysis/analysis.ipynb) · [SQL](./04-Supply-Chain-and-Inventory-Analysis/analysis.sql) · [Dashboard](./04-Supply-Chain-and-Inventory-Analysis/outputs/dashboard.html) · [Power BI](./04-Supply-Chain-and-Inventory-Analysis/powerbi/POWERBI_BUILD_GUIDE.md) |
+| [05. A/B Testing and Conversion Analysis](./05-AB-Testing-and-Conversion-Analysis/) | Does the new checkout page lead to more purchases? | [Data](./05-AB-Testing-and-Conversion-Analysis/data/raw.csv) · [Notebook](./05-AB-Testing-and-Conversion-Analysis/analysis.ipynb) · [SQL](./05-AB-Testing-and-Conversion-Analysis/analysis.sql) · [Dashboard](./05-AB-Testing-and-Conversion-Analysis/outputs/dashboard.html) · [Power BI](./05-AB-Testing-and-Conversion-Analysis/powerbi/POWERBI_BUILD_GUIDE.md) |
+
+## Power BI & Executive Dashboard Pack
+
+Every project includes an upgraded interactive Power BI-style dashboard (`outputs/dashboard.html`), a high-resolution executive snapshot (`outputs/powerbi_dashboard_preview.png`), and ready-to-import Power BI assets:
+
+- **One-Click Power BI Theme:** [`tajamul_executive_theme.json`](./tajamul_executive_theme.json)
+- **Header Avatar Icon:** [`tajamul_avatar_circle.png`](./tajamul_avatar_circle.png)
+- **Full Power BI Replacement Guide:** [`POWERBI_REPLACEMENT_GUIDE.md`](./POWERBI_REPLACEMENT_GUIDE.md)
+- **YouTube Channel:** [@TajamulCodes](https://www.youtube.com/@TajamulCodes)
+
+| Project | Executive Dashboard Preview |
+| :--- | :--- |
+| [01. Retail Sales & Profitability](./01-Retail-Sales-and-Profitability-Analysis/) | ![Retail Sales Dashboard](./01-Retail-Sales-and-Profitability-Analysis/outputs/powerbi_dashboard_preview.png) |
+| [02. Customer Segmentation (RFM)](./02-Customer-Segmentation-Analysis/) | ![Customer Segmentation Dashboard](./02-Customer-Segmentation-Analysis/outputs/powerbi_dashboard_preview.png) |
+| [03. Customer Churn & Retention](./03-Customer-Churn-and-Retention-Analysis/) | ![Customer Churn Dashboard](./03-Customer-Churn-and-Retention-Analysis/outputs/powerbi_dashboard_preview.png) |
+| [04. Supply Chain & Inventory](./04-Supply-Chain-and-Inventory-Analysis/) | ![Supply Chain Dashboard](./04-Supply-Chain-and-Inventory-Analysis/outputs/powerbi_dashboard_preview.png) |
+| [05. A/B Testing & Conversion](./05-AB-Testing-and-Conversion-Analysis/) | ![AB Testing Dashboard](./05-AB-Testing-and-Conversion-Analysis/outputs/powerbi_dashboard_preview.png) |
 
 **New to data analysis?** Start with retail sales. Compare how much the store keeps from every $100 in sales at different discount levels. Then check whether the same pattern holds for similar products.
 

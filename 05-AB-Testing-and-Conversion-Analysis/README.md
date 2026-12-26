@@ -79,7 +79,9 @@ The notebook contains the supporting breakdown in `outputs/detail.csv`. This rec
 
 ## Dashboard and output files
 
-Download or clone the project and open [`outputs/dashboard.html`](outputs/dashboard.html) in a browser. It works offline and provides KPI cards, a chart and a searchable summary table. The text filter only filters table rows; it does not recompute cards or charts. GitHub's file view does not execute HTML dashboards.
+![Power BI Executive Dashboard](outputs/powerbi_dashboard_preview.png)
+
+Download or clone the project and open [`outputs/dashboard.html`](outputs/dashboard.html) in a browser for the upgraded interactive Power BI-style dashboard (with live slicers, KPI cards, and charts). For Power BI Desktop, use [`powerbi/measures.dax`](powerbi/measures.dax), [`powerbi/POWERBI_BUILD_GUIDE.md`](powerbi/POWERBI_BUILD_GUIDE.md), and the shared theme [`../tajamul_executive_theme.json`](../tajamul_executive_theme.json).
 
 | File | Purpose |
 |---|---|
@@ -91,6 +93,10 @@ Download or clone the project and open [`outputs/dashboard.html`](outputs/dashbo
 | [`outputs/analysis_ready.csv`](outputs/analysis_ready.csv) | Validated analysis facts |
 | [`outputs/sql_results.csv`](outputs/sql_results.csv) | SQL query results |
 | [`outputs/data_quality.csv`](outputs/data_quality.csv) | Source profiling evidence |
+| [`outputs/dashboard.html`](outputs/dashboard.html) | Upgraded interactive Power BI-style HTML dashboard |
+| [`outputs/powerbi_dashboard_preview.png`](outputs/powerbi_dashboard_preview.png) | High-resolution Power BI executive dashboard preview |
+| [`powerbi/measures.dax`](powerbi/measures.dax) | Ready-to-paste DAX measures wired to `analysis_ready.csv` |
+| [`powerbi/POWERBI_BUILD_GUIDE.md`](powerbi/POWERBI_BUILD_GUIDE.md) | Step-by-step Power BI Desktop layout & build guide |
 
 ## How to run
 
@@ -119,7 +125,11 @@ python generate_data.py
 
 ## Power BI / Tableau extension
 
-Import `outputs/analysis_ready.csv` and `outputs/summary.csv`. Rebuild the specified measures with ratio-of-sums where relevant, add segment filters and reconcile the unfiltered totals to `outputs/metrics.json`. This package includes an HTML dashboard, not a PBIX or Tableau workbook.
+This project includes a ready-to-use Power BI pack:
+1. Import [`../tajamul_executive_theme.json`](../tajamul_executive_theme.json) in Power BI Desktop (`View -> Themes -> Browse for themes`).
+2. Connect [`outputs/analysis_ready.csv`](outputs/analysis_ready.csv) and paste the DAX formulas from [`powerbi/measures.dax`](powerbi/measures.dax).
+3. Follow [`powerbi/POWERBI_BUILD_GUIDE.md`](powerbi/POWERBI_BUILD_GUIDE.md) and insert [`../tajamul_avatar_circle.png`](../tajamul_avatar_circle.png) in the header bar.
+4. Reconcile unfiltered totals against [`outputs/metrics.json`](outputs/metrics.json) and save your `.pbix` in the `powerbi/` folder.
 
 ## Limitations
 

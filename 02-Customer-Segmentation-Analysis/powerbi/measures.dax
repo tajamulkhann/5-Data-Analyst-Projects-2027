@@ -1,0 +1,24 @@
+-- Project 02: Customer Segmentation (RFM) Analysis
+-- Table: analysis_ready (from outputs/analysis_ready.csv)
+
+Total Customers = DISTINCTCOUNT(analysis_ready[customer_id])
+
+Total Revenue = SUM(analysis_ready[monetary])
+
+At-Risk High Value Customers =
+CALCULATE(
+    [Total Customers],
+    analysis_ready[segment] = "At risk high value"
+)
+
+At-Risk Historical Spend =
+CALCULATE(
+    [Total Revenue],
+    analysis_ready[segment] = "At risk high value"
+)
+
+Median Recency (Days) = MEDIAN(analysis_ready[recency_days])
+
+At-Risk 60d Customers = CALCULATE([Total Customers], analysis_ready[recency_days] >= 60)
+At-Risk 90d Customers = CALCULATE([Total Customers], analysis_ready[recency_days] >= 90)
+At-Risk 120d Customers = CALCULATE([Total Customers], analysis_ready[recency_days] >= 120)

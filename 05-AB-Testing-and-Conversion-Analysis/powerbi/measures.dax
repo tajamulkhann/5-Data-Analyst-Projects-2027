@@ -1,0 +1,19 @@
+-- Project 05: A/B Testing & Conversion Analysis
+-- Table: analysis_ready (from outputs/analysis_ready.csv)
+
+Total Users = COUNTROWS(analysis_ready)
+
+Total Conversions = SUM(analysis_ready[converted])
+
+Conversion Rate % = DIVIDE([Total Conversions], [Total Users], 0)
+
+Control Conversion % =
+CALCULATE([Conversion Rate %], analysis_ready[variant] = "Control")
+
+Treatment Conversion % =
+CALCULATE([Conversion Rate %], analysis_ready[variant] = "Treatment")
+
+Absolute Lift (pp) = ([Treatment Conversion %] - [Control Conversion %]) * 100
+
+Relative Lift % =
+DIVIDE([Treatment Conversion %] - [Control Conversion %], [Control Conversion %], 0)
